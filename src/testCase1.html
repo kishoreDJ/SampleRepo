@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Adding Testcase1 from branch testCase/CUstomerSearch</h1>
+  </header>
+
+  <main>
+    <section>
+      <h2>About</h2>
+      
+    </section>
+
+    <section>
+      <h2>Say hello</h2>
+      <form id="hello-form">
+        <label for="name">Your name</label>
+        <input type="text" id="name" name="name" required>
+        <button type="submit">Greet</button>
+      </form>
+      <p id="greeting" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Sample Page</p>
+  </footer>
+
+  <script>
+    document.getElementById('hello-form').addEventListener('submit', function (event) {
+      event.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      document.getElementById('greeting').textContent = 'Hello, ' + (name || 'there') + '!';
+    });
+  </script>
+</body>
+</html>
